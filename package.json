@@ -19,7 +19,7 @@
   "author": "blueedgetechno",
   "license": "CC0-1.0",
   "devDependencies": {
-    "electron": "^9.0.5"
+    "electron": "^35.7.5"
   },
   "dependencies": {
     "node-static": "^0.7.11"
